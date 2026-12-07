@@ -1,6 +1,6 @@
 <br><p align="center"><b>ChatBot with Amazon Lex 🤖</b></p><br>
 <hr>
-
+ 
 <br><p><b><u>Steps: </u></b></p><br>
  
 - Access AWS Console. Use of Amazon Lex. Create ChatBot with basic configurations (IAM Roles and Idle session timeout, ..). 
