@@ -5,7 +5,7 @@
  
 - Access AWS Console. Use of Amazon Lex. Create ChatBot with basic configurations (IAM Roles and Idle session timeout, ..). 
 
-- Amazon Lex. Specify Intents and Slots. Define Response from Fulfillments, Closing Responses, etc.
+- Amazon Lex. Specify Intents and Slots. Define Response from Fulfillments, Closing Responses, etc. 
 
 - Time to connect Lambda. Integration of our python script. Validates Data Slots and provides Flexibility with customization in the specific needs.
 
