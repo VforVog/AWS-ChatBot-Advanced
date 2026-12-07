@@ -11,7 +11,7 @@
 
 - We connect Lambda function wherever we want (in the Test chatbot and the specific responses that we want).
 
-- We make IAM role, in order to integρate our chatbot to Kommunicate.
+- We make IAM role, in order to integrate our chatbot to Kommunicate.
 
 - We develop a simple UI Website. We host our static website "index.html" to S3 Bucket.
 
